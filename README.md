@@ -152,3 +152,12 @@ FR : Comparer les estimations de facteurs alternatifs sans sommer ni sélectionn
 EN: Compare alternative-factor estimates without summing or automatically selecting factors.
 
 ES: Comparar estimaciones de factores alternativos sin sumar ni seleccionar automáticamente.
+
+
+## Mise à jour / Update / Actualización
+
+Le comparateur refuse les identifiants de facteurs vides et les doublons masqués par des espaces.
+
+Reject blank factor IDs and duplicates concealed by whitespace. Preserve the supplied labels in valid output.
+
+Rechazar identificadores vacíos y duplicados ocultos por espacios. Conservar las etiquetas proporcionadas en resultados válidos.
